@@ -1651,6 +1651,18 @@
   ],
   "12": [
     {
+      "url": "https://a.espncdn.com/photo/2026/0708/r1686582_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Bijan Robinson is a strong option to be your No. 1 pick in almost any format, knockout leagues included.",
+      "gameId": "401873079",
+      "week": 12,
+      "playerIds": [
+        "9509"
+      ],
+      "score": 13.29
+    },
+    {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/acea316f3dfd4427beae8c137e9ff95c1173/acea316f3dfd4427beae8c137e9ff95c1173.jpg",
       "width": 576,
       "height": 324,
@@ -1661,6 +1673,30 @@
         "7611"
       ],
       "score": 11
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Chuba Hubbard rushes for three scores as Panthers take down Bucs ",
+      "gameId": "401873094",
+      "week": 12,
+      "playerIds": [
+        "7594"
+      ],
+      "score": 11
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_182408523_37711091112/ss_20261201_182408523_37711091112.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Bucky Irving is a must start in fantasy this week",
+      "gameId": "401873079",
+      "week": 12,
+      "playerIds": [
+        "11584"
+      ],
+      "score": 7.71
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1127/4f5a4748-cf79-4e31-9d08-a37a58aad430/4f5a4748-cf79-4e31-9d08-a37a58aad430.jpg",
@@ -1675,23 +1711,23 @@
       "score": 7.49
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_102829028_3769461/ss_20261130_102829028_3769461.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/a19627b5764649c9b19ed7c90049e6dc1068/a19627b5764649c9b19ed7c90049e6dc1068.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Stephen A. and Orlovsky get heated during Sam Darnold debate",
-      "gameId": "401873081",
+      "caption": "Jaxon Smith-Njigba hauls in 56-yard TD pass for Seahawks",
+      "gameId": "401873091",
       "week": 12,
       "playerIds": [
-        "4943"
+        "9488"
       ],
-      "score": 5.88
+      "score": 7.35
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753679_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Jamar Cain",
-      "gameId": "401873081",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_185005592_37711241140/ss_20261201_185005592_37711241140.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Jeremiah Trotter Jr. is a priority fantasy pickup this week",
+      "gameId": "401873079",
       "week": 12,
       "playerIds": [],
       "score": 3
@@ -1707,36 +1743,14 @@
       "score": 3
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753686_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "",
-      "gameId": "401873081",
+      "url": "https://a.espncdn.com/photo/2026/1201/r1754257_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Coach Kellen Moore has the Saints sitting at 3-8 with six games left in the regular season.",
+      "gameId": "401873079",
       "week": 12,
       "playerIds": [],
-      "score": 2
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "",
-      "gameId": "401873081",
-      "week": 12,
-      "playerIds": [],
-      "score": 2
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
-      "gameId": "401873081",
-      "week": 12,
-      "playerIds": [
-        "4017"
-      ],
-      "score": 0.17
+      "score": 1
     }
   ]
 }

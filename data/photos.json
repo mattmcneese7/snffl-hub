@@ -1752,5 +1752,53 @@
       "playerIds": [],
       "score": 1
     }
+  ],
+  "13": [
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_110313834_3775548/ss_20261204_110313834_3775548.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Yates 'incredibly optimistic' about Kenneth Walker III for fantasy playoffs",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "8151"
+      ],
+      "score": 6.38
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1204/r1755507_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jaymyr Gibbs, scored 51.2 points on Thanksgiving, has scored at least 37 points in five contests this season and fewer than 20 in only two.",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [],
+      "score": 6
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_110545271_3775550/ss_20261204_110545271_3775550.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Joe Milton III could be a nice short-term fantasy QB",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "11557"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_105758646_3775544/ss_20261204_105758646_3775544.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Dopp: Jalen Coker is a risky flex option if you roll with him",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "11646"
+      ],
+      "score": 4
+    }
   ]
 }

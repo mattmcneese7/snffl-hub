@@ -1755,116 +1755,179 @@
   ],
   "13": [
     {
-      "url": "https://a.espncdn.com/photo/2026/1203/nfl_rb-rivals_16x9.jpg",
-      "width": 1500,
-      "height": 844,
-      "caption": "Barry Sanders and Emmitt Smith see themselves in Jahmyr Gibbs and Bijan Robinson.",
+      "url": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jameson Williams is off to a slow start with six catches for 78 yards and no touchdowns for a Lions team that has 62 points in two games.",
       "gameId": "401873096",
       "week": 13,
       "playerIds": [
-        "9221",
-        "9509"
+        "8148"
+      ],
+      "score": 10
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Justin Jefferson, Minnesota Vikings wide receiver",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "6794"
       ],
       "score": 7
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112140084_3769497684/ss_20261130_112140084_3769497684.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "12524"
-      ],
-      "score": 4
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_140916092_3770715/ss_20261201_140916092_3770715.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Barry Sanders is a fan of Jahmyr Gibbs, Bijan Robinson",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "9221",
-        "9509"
-      ],
-      "score": 4
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/ss_20261201_135406828_3770703839/ss_20261201_135406828_3770703839.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Ja'Marr Chase: I've never seen anybody work harder than Joe Burrow",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "6770",
-        "7564"
-      ],
-      "score": 4
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_brooks/dm_261202_brooks.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Mike Kaye breaks down what Jonathon Brooks' return means for Carolina's backfield down the stretch.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
-      "score": 3
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1204/r1755524_1296x864cc.jpg",
+      "url": "https://a.espncdn.com/photo/2026/0914/r1716699_1296x729_16-9.jpg",
       "width": 1296,
-      "height": 864,
-      "caption": "Barry Sanders and Emmitt Smith, contemporaries and atop most lists of the greatest running backs, had a friendly rivalry that helped them push each other to new heights.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
-      "score": 3
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1204/r1755539_1296x864cc.jpg",
-      "width": 1296,
-      "height": 864,
-      "caption": "Gibbs and Robinson have been following each other's career since college.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
-      "score": 3
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1204/r1755506_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Entering Week 13, Panthers running back Chuba Hubbard ranks fifth in the league in total rushing yards with 1,029.",
+      "height": 729,
+      "caption": "Jonathan Taylor, Indianapolis Colts running back",
       "gameId": "401873096",
       "week": 13,
       "playerIds": [
-        "7594"
+        "6813"
       ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0928/r1723051_2_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Denzel Boston, Cleveland Browns wide receiver",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "13346"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1109/r1743618_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jordyn Tyson, New Orleans Saints wide receiver",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "13281"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1018/r1732405_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Woody Marks, Houston Texans running back",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "12474"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "CeeDee Lamb, Dallas Cowboys wide receiver",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "6786"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
+      "width": 800,
+      "height": 450,
+      "caption": "Pay attention to Joe Burrow's status heading into his Week 13 road matchup in Cleveland.",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "6770"
+      ],
+      "score": 5
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0914/r1716522_800x450_16-9.jpg",
+      "width": 800,
+      "height": 450,
+      "caption": "David Montgomery of the Houston Texans is on track to play in Week 13.",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "5892"
+      ],
+      "score": 5
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_105758646_3775544/ss_20261204_105758646_3775544.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Dopp: Jalen Coker is a risky flex option if you roll with him",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "11646"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112111986_3769496/ss_20261130_112111986_3769496.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Jahmyr Gibbs has been the best player in fantasy this season",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "9221"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Rome_Odunze/dm_261202_Rome_Odunze.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Rome Odunze is in a great spot for fantasy in Week 13",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "11620"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1006/r1727003_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Chiefs player in white jersey with red helmet and #9 pumping his arms while running with the ball",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [],
+      "score": 3
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1004/r1725951_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [],
       "score": 2
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Micah Parsons",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/ss_20261129_182345537_3768787/ss_20261129_182345537_3768787.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why fantasy managers should consider Cam Ward after Week 12",
       "gameId": "401873096",
       "week": 13,
-      "playerIds": [],
-      "score": 1
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1203/r1755036_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "On Dec. 26, 2014, John Spytek's daughter Evelyn passed away after being born with cytomegalovirus, or congenital CMV. He now honors her through his family's foundation and his cleats.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
+      "playerIds": [
+        "12522"
+      ],
       "score": 1
     }
   ]

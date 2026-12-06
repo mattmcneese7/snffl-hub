@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "throughWeek": 12,
- "builtAt": "2026-12-05T16:47:45.148Z",
+ "builtAt": "2026-12-06T16:47:54.874Z",
  "shrinkGames": 4,
  "positionMean": {
   "QB": 16.32,
@@ -11961,60 +11961,6 @@
   }
  },
  "schedule": {
-  "LAR": [
-   {
-    "week": 13,
-    "opponent": "KC",
-    "home": true
-   },
-   {
-    "week": 14,
-    "opponent": "SF",
-    "home": false
-   },
-   {
-    "week": 15,
-    "opponent": "DAL",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "SEA",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "TB",
-    "home": false
-   }
-  ],
-  "KC": [
-   {
-    "week": 13,
-    "opponent": "LAR",
-    "home": false
-   },
-   {
-    "week": 14,
-    "opponent": "CIN",
-    "home": false
-   },
-   {
-    "week": 15,
-    "opponent": "NE",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "SF",
-    "home": true
-   },
-   {
-    "week": 17,
-    "opponent": "LAC",
-    "home": false
-   }
-  ],
   "ATL": [
    {
     "week": 13,
@@ -12655,6 +12601,60 @@
    {
     "week": 17,
     "opponent": "GB",
+    "home": false
+   }
+  ],
+  "LAR": [
+   {
+    "week": 13,
+    "opponent": "KC",
+    "home": true
+   },
+   {
+    "week": 14,
+    "opponent": "SF",
+    "home": false
+   },
+   {
+    "week": 15,
+    "opponent": "DAL",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "SEA",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "TB",
+    "home": false
+   }
+  ],
+  "KC": [
+   {
+    "week": 13,
+    "opponent": "LAR",
+    "home": false
+   },
+   {
+    "week": 14,
+    "opponent": "CIN",
+    "home": false
+   },
+   {
+    "week": 15,
+    "opponent": "NE",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "SF",
+    "home": true
+   },
+   {
+    "week": 17,
+    "opponent": "LAC",
     "home": false
    }
   ],

@@ -1755,161 +1755,102 @@
   ],
   "13": [
     {
-      "url": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Jameson Williams is off to a slow start with six catches for 78 yards and no touchdowns for a Lions team that has 62 points in two games.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "8148"
-      ],
-      "score": 10
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Justin Jefferson, Minnesota Vikings wide receiver",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "6794"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/0914/r1716699_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Jonathan Taylor, Indianapolis Colts running back",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "6813"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/0928/r1723051_2_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Denzel Boston, Cleveland Browns wide receiver",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "13346"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1109/r1743618_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Jordyn Tyson, New Orleans Saints wide receiver",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "13281"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1018/r1732405_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Woody Marks, Houston Texans running back",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "12474"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/0903/r1711058_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "CeeDee Lamb, Dallas Cowboys wide receiver",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "6786"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1117/r1747129_800x450_16-9.jpg",
-      "width": 800,
-      "height": 450,
-      "caption": "Pay attention to Joe Burrow's status heading into his Week 13 road matchup in Cleveland.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "6770"
-      ],
-      "score": 5
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/0914/r1716522_800x450_16-9.jpg",
-      "width": 800,
-      "height": 450,
-      "caption": "David Montgomery of the Houston Texans is on track to play in Week 13.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [
-        "5892"
-      ],
-      "score": 5
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/ss_20261204_105758646_3775544/ss_20261204_105758646_3775544.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/62bc22d6-87e2-48a9-b817-c2f1e557bf5d/62bc22d6-87e2-48a9-b817-c2f1e557bf5d.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Dopp: Jalen Coker is a risky flex option if you roll with him",
-      "gameId": "401873096",
+      "caption": "Spencer Rattler finds Devaughn Vele in the end zone for Saints TD",
+      "gameId": "401873099",
       "week": 13,
       "playerIds": [
-        "11646"
+        "11834"
       ],
-      "score": 4
+      "score": 8.5
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/ss_20261130_112111986_3769496/ss_20261130_112111986_3769496.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Titans_beat_Commanders_IA/dm_261206_Titans_beat_Commanders_IA.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Why Jahmyr Gibbs has been the best player in fantasy this season",
-      "gameId": "401873096",
+      "caption": "Turron Davenport breaks down how important Carnell Tate has been for the Titans in a down season.",
+      "gameId": "401873102",
       "week": 13,
       "playerIds": [
-        "9221"
+        "13279"
       ],
-      "score": 4
+      "score": 7.84
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Rome_Odunze/dm_261202_Rome_Odunze.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/dbb11108-acae-4936-a18e-0491a81216d5/dbb11108-acae-4936-a18e-0491a81216d5.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Why Rome Odunze is in a great spot for fantasy in Week 13",
-      "gameId": "401873096",
+      "caption": "Caleb Williams finds Rome Odunze wide open for another Bears TD",
+      "gameId": "401873100",
       "week": 13,
       "playerIds": [
+        "11560",
         "11620"
       ],
-      "score": 4
+      "score": 7.74
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1006/r1727003_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Chiefs player in white jersey with red helmet and #9 pumping his arms while running with the ball",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135319297_3781190844/ss_20261207_135319297_3781190844.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
       "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "12524"
+      ],
+      "score": 6.73
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Browns_beat_Bengals_IA/dm_261206_Browns_beat_Bengals_IA.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Daniel Oyefusi breaks down Shedeur Sanders giving confidence in his team and Browns fans.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "12524"
+      ],
+      "score": 6.73
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135325892_3781191862/ss_20261207_135325892_3781191862.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status? ",
+      "gameId": "401873096",
+      "week": 13,
+      "playerIds": [
+        "8131"
+      ],
+      "score": 6.34
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/0f03485297e741d393435197a414e4341199/0f03485297e741d393435197a414e4341199.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "James Cook's TD gives Bills first lead of the game",
+      "gameId": "401873105",
+      "week": 13,
+      "playerIds": [
+        "8138"
+      ],
+      "score": 5.79
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/dde0143b-3f64-480b-a8d8-0905631e65cb/dde0143b-3f64-480b-a8d8-0905631e65cb.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Evan Engram scores Broncos' first touchdown ",
+      "gameId": "401873103",
       "week": 13,
       "playerIds": [],
       "score": 3
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1004/r1725951_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1206/r1756420_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
       "caption": "",
@@ -1919,15 +1860,13 @@
       "score": 2
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/ss_20261129_182345537_3768787/ss_20261129_182345537_3768787.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Why fantasy managers should consider Cam Ward after Week 12",
+      "url": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
+      "width": 600,
+      "height": 400,
+      "caption": "In his first game in nearly two years, Justin Tucker accounted for all nine of the Chiefs' first-half points, connecting on three field goals, the first from 49 yards.",
       "gameId": "401873096",
       "week": 13,
-      "playerIds": [
-        "12522"
-      ],
+      "playerIds": [],
       "score": 1
     }
   ]

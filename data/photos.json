@@ -1755,6 +1755,92 @@
   ],
   "13": [
     {
+      "url": "https://a.espncdn.com/photo/2026/1026/r1736551_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Joe Burrow has thrown eight touchdown passes over the past two weeks and is right back in the MVP conversation.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "6770"
+      ],
+      "score": 11.28
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0902/r1710593_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jameson Williams is off to a slow start with six catches for 78 yards and no touchdowns for a Lions team that has 62 points in two games.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "8148"
+      ],
+      "score": 10.43
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0923/r1720966_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jahmyr Gibbs is the ideal fantasy running back, one with an incredibly high ceiling <i>and</i> an impressive floor.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "9221"
+      ],
+      "score": 9.94
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1110/r1743989_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Joe Burrow has overtaken seasonlong leader Josh Allen as the favorite to win MVP.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "4984",
+        "6770"
+      ],
+      "score": 9.71
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1006/r1727003_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Kenneth Walker III has cooled off slightly after a hot start with his new team in Kansas City.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "8151"
+      ],
+      "score": 9.38
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1208/r1757355_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Ladd McConkey, Los Angeles Chargers wide receiver",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "11635"
+      ],
+      "score": 9.15
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1124/r1750666_2_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Brock Purdy continued his stellar play has overtaken Joe Burrow in the MVP race.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "6770",
+        "8183"
+      ],
+      "score": 8.66
+    },
+    {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/62bc22d6-87e2-48a9-b817-c2f1e557bf5d/62bc22d6-87e2-48a9-b817-c2f1e557bf5d.jpg",
       "width": 576,
       "height": 324,
@@ -1765,6 +1851,30 @@
         "11834"
       ],
       "score": 8.5
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1117/r1746919_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "No quarterback has put together more start-worthy performances this season than Joe Burrow, and he's done so with a very high weekly floor.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "6770"
+      ],
+      "score": 8.28
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1201/r1754144_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Why not Jahmyr Gibbs for MVP? The running back has 1,754 total yards and 18 TDs for the 8-3 Lions.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "9221"
+      ],
+      "score": 7.94
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Titans_beat_Commanders_IA/dm_261206_Titans_beat_Commanders_IA.jpg",
@@ -1792,16 +1902,52 @@
       "score": 7.74
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135319297_3781190844/ss_20261207_135319297_3781190844.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Is Shedeur Sanders a viable fantasy option in the coming weeks?",
-      "gameId": "401873096",
+      "url": "https://a.espncdn.com/photo/2026/1109/r1743618_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jordyn Tyson, New Orleans Saints wide receiver",
+      "gameId": "401873097",
       "week": 13,
       "playerIds": [
-        "12524"
+        "13281"
       ],
-      "score": 6.73
+      "score": 7.73
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0730/r1695455_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Josh Allen",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "4984"
+      ],
+      "score": 7.71
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_093043267_3780949/ss_20261207_093043267_3780949.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "What separates Brock Purdy from the other NFL MVP candidates?",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "8183"
+      ],
+      "score": 7.67
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0928/r1723051_2_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Denzel Boston, Cleveland Browns wide receiver",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "13346"
+      ],
+      "score": 7.36
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Browns_beat_Bengals_IA/dm_261206_Browns_beat_Bengals_IA.jpg",
@@ -1816,16 +1962,52 @@
       "score": 6.73
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_135325892_3781191862/ss_20261207_135325892_3781191862.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "What does Isaiah Likely's nice game vs. the 49ers mean for his fantasy status? ",
-      "gameId": "401873096",
+      "url": "https://a.espncdn.com/photo/2026/1103/r1740552_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Caleb Williams has inserted himself into the MVP conversation with his stellar play since returning from injury.",
+      "gameId": "401873097",
       "week": 13,
       "playerIds": [
-        "8131"
+        "11560"
       ],
-      "score": 6.34
+      "score": 6.65
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1005/r1726378_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Trevor Lawrence finds himself in the thick of the MVP face following another standout performance.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "7523"
+      ],
+      "score": 6.32
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1117/r1747150_2_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Joe Burrow is the odds-on favorite for MVP after delivering yet another standout performance.",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "6770"
+      ],
+      "score": 6.28
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_fantasy_Ladd_McConkey/dm_261206_fantasy_Ladd_McConkey.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Is Ladd McConkey finally a legit fantasy starter?",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "11635"
+      ],
+      "score": 6.15
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/0f03485297e741d393435197a414e4341199/0f03485297e741d393435197a414e4341199.jpg",
@@ -1840,6 +2022,18 @@
       "score": 5.79
     },
     {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1101/ss_20261101_194243923_3721518/ss_20261101_194243923_3721518.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Tony Pollard's fantasy outlook is trending up",
+      "gameId": "401873097",
+      "week": 13,
+      "playerIds": [
+        "5967"
+      ],
+      "score": 5.46
+    },
+    {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/dde0143b-3f64-480b-a8d8-0905631e65cb/dde0143b-3f64-480b-a8d8-0905631e65cb.jpg",
       "width": 576,
       "height": 324,
@@ -1848,26 +2042,6 @@
       "week": 13,
       "playerIds": [],
       "score": 3
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1206/r1756420_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
-      "score": 2
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
-      "width": 600,
-      "height": 400,
-      "caption": "In his first game in nearly two years, Justin Tucker accounted for all nine of the Chiefs' first-half points, connecting on three field goals, the first from 49 yards.",
-      "gameId": "401873096",
-      "week": 13,
-      "playerIds": [],
-      "score": 1
     }
   ]
 }

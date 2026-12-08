@@ -551,6 +551,16 @@
   "short": "T. Hemingway",
   "team": "WAS"
  },
+ "3357": {
+  "espnId": "2574511",
+  "headshot": "https://sleepercdn.com/content/nfl/players/3357.jpg",
+  "id": "3357",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/ne.png",
+  "name": "Brandon Allen",
+  "position": "QB",
+  "short": "B. Allen",
+  "team": "NE"
+ },
  "3451": {
   "espnId": "2971573",
   "headshot": "https://sleepercdn.com/content/nfl/players/3451.jpg",
@@ -909,6 +919,8 @@
   "espnId": "3059989",
   "headshot": "https://sleepercdn.com/content/nfl/players/4464.jpg",
   "id": "4464",
+  "injuryPart": "Coach's Decision",
+  "injuryStatus": "Out",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/sea.png",
   "name": "Nick Mullens",
   "position": "QB",
@@ -2304,6 +2316,8 @@
   "espnId": "4039505",
   "headshot": "https://sleepercdn.com/content/nfl/players/7204.jpg",
   "id": "7204",
+  "injuryPart": "Knee",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/ne.png",
   "name": "Reggie Gilliam",
   "position": "RB",
@@ -2616,16 +2630,6 @@
   "position": "WR",
   "short": "E. Moore",
   "team": "PHI"
- },
- "7599": {
-  "espnId": "4374033",
-  "headshot": "https://sleepercdn.com/content/nfl/players/7599.jpg",
-  "id": "7599",
-  "logo": "https://sleepercdn.com/images/team_logos/nfl/ari.png",
-  "name": "Jermar Jefferson",
-  "position": "RB",
-  "short": "J. Jefferson",
-  "team": "ARI"
  },
  "7600": {
   "espnId": "4361411",
@@ -4101,6 +4105,8 @@
   "espnId": "4427095",
   "headshot": "https://sleepercdn.com/content/nfl/players/9501.jpg",
   "id": "9501",
+  "injuryPart": "Ankle",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/ne.png",
   "name": "DeMario Douglas",
   "position": "WR",
@@ -4207,6 +4213,8 @@
   "espnId": "4429205",
   "headshot": "https://sleepercdn.com/content/nfl/players/9756.jpg",
   "id": "9756",
+  "injuryPart": "Thumb",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/min.png",
   "name": "Jordan Addison",
   "position": "WR",
@@ -5813,6 +5821,16 @@
   "short": "J. Jones",
   "team": "MIN"
  },
+ "11931": {
+  "espnId": "4368343",
+  "headshot": "https://sleepercdn.com/content/nfl/players/11931.jpg",
+  "id": "11931",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/bal.png",
+  "name": "Austin Reed",
+  "position": "QB",
+  "short": "A. Reed",
+  "team": "BAL"
+ },
  "11942": {
   "espnId": "4361088",
   "headshot": "https://sleepercdn.com/content/nfl/players/11942.jpg",
@@ -6017,16 +6035,6 @@
   "position": "RB",
   "short": "B. Smith",
   "team": "KC"
- },
- "12457": {
-  "espnId": "4685279",
-  "headshot": "https://sleepercdn.com/content/nfl/players/12457.jpg",
-  "id": "12457",
-  "logo": "https://sleepercdn.com/images/team_logos/nfl/phi.png",
-  "name": "Jaydon Blue",
-  "position": "RB",
-  "short": "J. Blue",
-  "team": "PHI"
  },
  "12460": {
   "espnId": "4696062",

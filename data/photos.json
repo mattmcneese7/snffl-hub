@@ -2046,98 +2046,97 @@
   ],
   "14": [
     {
-      "url": "https://a.espncdn.com/photo/2026/1211/r1758864_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "The Green Bay Packers expect to have Christian Watson in the lineup on Sunday night.",
-      "gameId": "401873109",
-      "week": 14,
-      "playerIds": [
-        "8167"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1127/r1752092_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Parker Washington",
-      "gameId": "401873109",
-      "week": 14,
-      "playerIds": [
-        "9487"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1207/r1756759_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Bucky Irving, RB, Tampa Bay Buccaneers",
-      "gameId": "401873109",
-      "week": 14,
-      "playerIds": [
-        "11584"
-      ],
-      "score": 7
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_111707521_3784582/ss_20261210_111707521_3784582.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/184c27cbc5ad4170a203da9cbd22ecf5967/184c27cbc5ad4170a203da9cbd22ecf5967.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Why Dopp, Clay have Jared Goff as the top QB in Week 14  ",
-      "gameId": "401873109",
+      "caption": "Sonny Styles picks off C.J. Stroud in the 4th quarter",
+      "gameId": "401873120",
       "week": 14,
       "playerIds": [
-        "3163"
+        "9758"
       ],
-      "score": 4
+      "score": 8.66
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1212/r1759129_1295x1296cc.png",
-      "width": 1295,
-      "height": 1296,
-      "caption": "Chuba Hubbard photo on left, three swatches at right from top: black, blue and blue.",
-      "gameId": "401873109",
-      "week": 14,
-      "playerIds": [
-        "7594"
-      ],
-      "score": 4
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Bucky_Irving_Wk_13/dm_261206_Bucky_Irving_Wk_13.jpg",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/9832e84b-c526-4807-a2a9-7c28d0f2f13c/9832e84b-c526-4807-a2a9-7c28d0f2f13c.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
-      "gameId": "401873109",
+      "caption": "Drake London keeps both feet in bounds for a Falcons TD",
+      "gameId": "401873120",
       "week": 14,
       "playerIds": [
-        "11584"
+        "8112"
       ],
-      "score": 4
+      "score": 7.33
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Week 14 features the Packers leather-inspired helmets and throwback uniforms, and the 49ers all-black option.",
-      "gameId": "401873109",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/0dbc8ada-d8a2-465f-842f-a685e4374f0b/0dbc8ada-d8a2-465f-842f-a685e4374f0b.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Joe Milton III is picked off by the Colts",
+      "gameId": "401873120",
+      "week": 14,
+      "playerIds": [
+        "11557"
+      ],
+      "score": 7.25
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/4d7c24ae-011b-494e-a50f-c74d73419501/4d7c24ae-011b-494e-a50f-c74d73419501.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Cam Ward finds Carnell Tate for a 3-yard TD ",
+      "gameId": "401873117",
+      "week": 14,
+      "playerIds": [
+        "12522",
+        "13279"
+      ],
+      "score": 6.9
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1213/r1759578_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Jayden Daniels win Week 14",
+      "gameId": "401873120",
+      "week": 14,
+      "playerIds": [
+        "11566"
+      ],
+      "score": 6.83
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/273e344e-e04e-4a0a-a838-08a0e5f7f07c/273e344e-e04e-4a0a-a838-08a0e5f7f07c.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Deion Sanders is loving Shedeur Sanders' passing TD",
+      "gameId": "401873120",
+      "week": 14,
+      "playerIds": [
+        "12524"
+      ],
+      "score": 5.96
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1213/r1759611_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "Colts WR Quez Watkins had a fitting celebration after catching a touchdown against his former team.",
+      "gameId": "401873120",
       "week": 14,
       "playerIds": [],
-      "score": 3
+      "score": 4
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1211/r1758859_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1213/r1759622_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
-      "caption": "Jahmyr Gibbs is listed as questionable for the Detroit Lions leading up to Sunday.",
-      "gameId": "401873109",
+      "caption": "",
+      "gameId": "401873120",
       "week": 14,
-      "playerIds": [
-        "9221"
-      ],
-      "score": 1
+      "playerIds": [],
+      "score": 2
     }
   ]
 }

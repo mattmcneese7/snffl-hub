@@ -1245,6 +1245,16 @@
   "short": "D. Carlson",
   "team": "MIA"
  },
+ "5113": {
+  "espnId": "4036335",
+  "headshot": "https://sleepercdn.com/content/nfl/players/5113.jpg",
+  "id": "5113",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/det.png",
+  "name": "Cedrick Wilson Jr.",
+  "position": "WR",
+  "short": "C. Wilson Jr.",
+  "team": "DET"
+ },
  "5119": {
   "espnId": "3124679",
   "headshot": "https://sleepercdn.com/content/nfl/players/5119.jpg",
@@ -1802,8 +1812,8 @@
   "espnId": "3948283",
   "headshot": "https://sleepercdn.com/content/nfl/players/6451.jpg",
   "id": "6451",
-  "injuryPart": "Knee",
-  "injuryStatus": "Out",
+  "injuryPart": "Knee - ACL",
+  "injuryStatus": "IR",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/chi.png",
   "name": "Stephen Carlson",
   "position": "TE",
@@ -2370,6 +2380,8 @@
   "espnId": "4360310",
   "headshot": "https://sleepercdn.com/content/nfl/players/7523.jpg",
   "id": "7523",
+  "injuryPart": "Concussion",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/jax.png",
   "name": "Trevor Lawrence",
   "position": "QB",
@@ -2487,16 +2499,6 @@
   "position": "TE",
   "short": "K. Pitts Sr.",
   "team": "ATL"
- },
- "7559": {
-  "espnId": "4240573",
-  "headshot": "https://sleepercdn.com/content/nfl/players/7559.jpg",
-  "id": "7559",
-  "logo": "https://sleepercdn.com/images/team_logos/nfl/bal.png",
-  "name": "Ihmir Smith-Marsette",
-  "position": "WR",
-  "short": "I. Smith-Marsette",
-  "team": "BAL"
  },
  "7562": {
   "espnId": "4360797",
@@ -3777,6 +3779,8 @@
   "espnId": "4032473",
   "headshot": "https://sleepercdn.com/content/nfl/players/8676.jpg",
   "id": "8676",
+  "injuryPart": "Ankle",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/sea.png",
   "name": "Rashid Shaheed",
   "position": "WR",
@@ -4849,6 +4853,16 @@
   "position": "WR",
   "short": "X. Gipson",
   "team": "NYG"
+ },
+ "11311": {
+  "espnId": "4689988",
+  "headshot": "https://sleepercdn.com/content/nfl/players/11311.jpg",
+  "id": "11311",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/lv.png",
+  "name": "Jason Brownlee",
+  "position": "WR",
+  "short": "J. Brownlee",
+  "team": "LV"
  },
  "11320": {
   "espnId": "4372716",
@@ -5959,6 +5973,15 @@
   "short": "T. Yassmin",
   "team": "GB"
  },
+ "12154": {
+  "headshot": "https://sleepercdn.com/content/nfl/players/12154.jpg",
+  "id": "12154",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/car.png",
+  "name": "Messiah Swinson",
+  "position": "TE",
+  "short": "M. Swinson",
+  "team": "CAR"
+ },
  "12171": {
   "espnId": "4373273",
   "headshot": "https://sleepercdn.com/content/nfl/players/12171.jpg",
@@ -6881,8 +6904,8 @@
   "espnId": "4708049",
   "headshot": "https://sleepercdn.com/content/nfl/players/12700.jpg",
   "id": "12700",
-  "injuryPart": "Knee",
-  "injuryStatus": "Out",
+  "injuryPart": "Knee - MCL",
+  "injuryStatus": "IR",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/min.png",
   "name": "Gavin Bartholomew",
   "position": "TE",
@@ -7008,6 +7031,8 @@
   "espnId": "4688552",
   "headshot": "https://sleepercdn.com/content/nfl/players/12765.jpg",
   "id": "12765",
+  "injuryPart": "Thumb",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/buf.png",
   "name": "Keleki Latu",
   "position": "TE",
@@ -7134,6 +7159,16 @@
   "position": "TE",
   "short": "R. Fairweather",
   "team": "CHI"
+ },
+ "12860": {
+  "espnId": "4426535",
+  "headshot": "https://sleepercdn.com/content/nfl/players/12860.jpg",
+  "id": "12860",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/lac.png",
+  "name": "Theo Wease Jr.",
+  "position": "WR",
+  "short": "T. Wease Jr.",
+  "team": "LAC"
  },
  "12863": {
   "espnId": "5093923",
@@ -7401,6 +7436,15 @@
   "short": "J. Wright",
   "team": "SEA"
  },
+ "13066": {
+  "headshot": "https://sleepercdn.com/content/nfl/players/13066.jpg",
+  "id": "13066",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/nyg.png",
+  "name": "Ben Sauls",
+  "position": "K",
+  "short": "B. Sauls",
+  "team": "NYG"
+ },
  "13074": {
   "espnId": "4428116",
   "headshot": "https://sleepercdn.com/content/nfl/players/13074.jpg",
@@ -7443,6 +7487,15 @@
   "short": "G. Larvadain",
   "team": "BAL"
  },
+ "13110": {
+  "headshot": "https://sleepercdn.com/content/nfl/players/13110.jpg",
+  "id": "13110",
+  "logo": "https://sleepercdn.com/images/team_logos/nfl/lar.png",
+  "name": "Zach Horton",
+  "position": "TE",
+  "short": "Z. Horton",
+  "team": "LAR"
+ },
  "13116": {
   "headshot": "https://sleepercdn.com/content/nfl/players/13116.jpg",
   "id": "13116",
@@ -7478,6 +7531,8 @@
   "espnId": "4715355",
   "headshot": "https://sleepercdn.com/content/nfl/players/13150.jpg",
   "id": "13150",
+  "injuryPart": "Knee",
+  "injuryStatus": "Questionable",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/phi.png",
   "name": "Darius Cooper",
   "position": "WR",
@@ -8018,6 +8073,8 @@
   "espnId": "4608858",
   "headshot": "https://sleepercdn.com/content/nfl/players/13321.jpg",
   "id": "13321",
+  "injuryPart": "Undisclosed",
+  "injuryStatus": "Out",
   "logo": "https://sleepercdn.com/images/team_logos/nfl/lar.png",
   "name": "Dan Villari",
   "position": "TE",

@@ -8,10 +8,10 @@
    "primary": "#c417cd",
    "secondary": "#f3dde6"
   },
-  "losses": 11,
+  "losses": 12,
   "manager": "mattmcneese",
-  "pointsAgainst": 1472.6,
-  "pointsFor": 1115.88,
+  "pointsAgainst": 1587.28,
+  "pointsFor": 1177.24,
   "rosterId": 1,
   "starters": [
    "11557",
@@ -40,8 +40,8 @@
   },
   "losses": 3,
   "manager": "nunnells",
-  "pointsAgainst": 1388.6,
-  "pointsFor": 1656.3,
+  "pointsAgainst": 1455.98,
+  "pointsFor": 1793.76,
   "rosterId": 2,
   "starters": [
    "11566",
@@ -57,7 +57,7 @@
   "teamName": "Ha Ha Ha, Now Heres A Guy",
   "ties": 0,
   "userId": "1395619896850669568",
-  "wins": 10
+  "wins": 11
  },
  {
   "avatar": "d22e52781a5d7a94bcbf2aa70e748382",
@@ -68,10 +68,10 @@
    "primary": "#da1899",
    "secondary": "#eeebe0"
   },
-  "losses": 9,
+  "losses": 10,
   "manager": "bearcat2789",
-  "pointsAgainst": 1502.24,
-  "pointsFor": 1248.88,
+  "pointsAgainst": 1638.68,
+  "pointsFor": 1341.72,
   "rosterId": 3,
   "starters": [
    "4984",
@@ -98,10 +98,10 @@
    "primary": "#c65116",
    "secondary": "#f0dbe4"
   },
-  "losses": 5,
+  "losses": 6,
   "manager": "BedBathNBIJAN22",
-  "pointsAgainst": 1491.64,
-  "pointsFor": 1666.32,
+  "pointsAgainst": 1605.74,
+  "pointsFor": 1779.9,
   "rosterId": 4,
   "starters": [
    "8183",
@@ -128,10 +128,10 @@
    "primary": "#0e7c73",
    "secondary": "#d8deef"
   },
-  "losses": 5,
+  "losses": 6,
   "manager": "ItsYaBoyJack",
-  "pointsAgainst": 1323.94,
-  "pointsFor": 1425.76,
+  "pointsAgainst": 1461.8,
+  "pointsFor": 1549.6,
   "rosterId": 5,
   "starters": [
    "3163",
@@ -158,10 +158,10 @@
    "primary": "#255de7",
    "secondary": "#230b04"
   },
-  "losses": 6,
+  "losses": 7,
   "manager": "sebeatty",
-  "pointsAgainst": 1471.92,
-  "pointsFor": 1404.76,
+  "pointsAgainst": 1609.38,
+  "pointsFor": 1472.14,
   "rosterId": 6,
   "starters": [
    "6770",
@@ -190,8 +190,8 @@
   },
   "losses": 6,
   "manager": "DFWGilly",
-  "pointsAgainst": 1374.2,
-  "pointsFor": 1485.44,
+  "pointsAgainst": 1470.1,
+  "pointsFor": 1618.88,
   "rosterId": 7,
   "starters": [
    "12522",
@@ -207,7 +207,7 @@
   "teamName": "Romo911",
   "ties": 0,
   "userId": "466701626346827776",
-  "wins": 7
+  "wins": 8
  },
  {
   "avatar": "51385ba57cd089261f6de9ce483b8716",
@@ -218,19 +218,19 @@
    "primary": "#7f53ec",
    "secondary": "#f3dde6"
   },
-  "losses": 6,
+  "losses": 7,
   "manager": "LoRdAcE1848",
-  "pointsAgainst": 1446.7,
-  "pointsFor": 1491.46,
+  "pointsAgainst": 1576.78,
+  "pointsFor": 1586.84,
   "rosterId": 8,
   "starters": [
    "9228",
-   "11729",
+   "9221",
    "6801",
    "11646",
    "9480",
    "11620",
-   "13394",
+   "13287",
    "2020",
    "DEN"
   ],
@@ -248,10 +248,10 @@
    "primary": "#1676c3",
    "secondary": "#230b04"
   },
-  "losses": 10,
+  "losses": 11,
   "manager": "Tayodin",
-  "pointsAgainst": 1492.3,
-  "pointsFor": 1150.72,
+  "pointsAgainst": 1625.74,
+  "pointsFor": 1246.62,
   "rosterId": 9,
   "starters": [
    "12524",
@@ -280,8 +280,8 @@
   },
   "losses": 7,
   "manager": "SexRobot69",
-  "pointsAgainst": 1463.8,
-  "pointsFor": 1429.7,
+  "pointsAgainst": 1558.46,
+  "pointsFor": 1559.78,
   "rosterId": 10,
   "starters": [
    "11560",
@@ -292,12 +292,12 @@
    "7543",
    "11635",
    "12185",
-   "CLE"
+   "TB"
   ],
   "teamName": "First Down Syndrome",
   "ties": 0,
   "userId": "1395668568820953088",
-  "wins": 6
+  "wins": 7
  },
  {
   "avatar": "d55d1f7075eda01948318de4af616075",
@@ -310,16 +310,16 @@
   },
   "losses": 6,
   "manager": "JPellett3",
-  "pointsAgainst": 1511.24,
-  "pointsFor": 1507.62,
+  "pointsAgainst": 1635.8,
+  "pointsFor": 1644.76,
   "rosterId": 11,
   "starters": [
-   "13269",
+   "3294",
    "9224",
    "8112",
    "13279",
-   "9484",
-   "9500",
+   "0",
+   "7588",
    "8146",
    "3451",
    "SEA"
@@ -327,7 +327,7 @@
   "teamName": "Chase Browns with Downs",
   "ties": 0,
   "userId": "1395631787446636544",
-  "wins": 7
+  "wins": 8
  },
  {
   "avatar": "aebb25f7b5296b94cd96ac464cefca78",
@@ -340,8 +340,8 @@
   },
   "losses": 7,
   "manager": "jwslaney",
-  "pointsAgainst": 1387.56,
-  "pointsFor": 1472.46,
+  "pointsAgainst": 1448.92,
+  "pointsFor": 1587.68,
   "rosterId": 12,
   "starters": [
    "4046",
@@ -357,7 +357,7 @@
   "teamName": "Zyn-bo Squisher",
   "ties": 0,
   "userId": "1395473433927630848",
-  "wins": 6
+  "wins": 7
  },
  {
   "avatar": "d22e52781a5d7a94bcbf2aa70e748382",
@@ -370,8 +370,8 @@
   },
   "losses": 4,
   "manager": "Bheinzeyo",
-  "pointsAgainst": 1368.28,
-  "pointsFor": 1514.62,
+  "pointsAgainst": 1461.12,
+  "pointsFor": 1651.6,
   "rosterId": 13,
   "starters": [
    "1166",
@@ -387,7 +387,7 @@
   "teamName": "Jackson Off",
   "ties": 0,
   "userId": "1394399079663931392",
-  "wins": 9
+  "wins": 10
  },
  {
   "avatar": "82aec8e811b839b8ec25d7b458afd57b",
@@ -400,23 +400,23 @@
   },
   "losses": 6,
   "manager": "tripnistico",
-  "pointsAgainst": 1481.38,
-  "pointsFor": 1605.22,
+  "pointsAgainst": 1594.96,
+  "pointsFor": 1719.32,
   "rosterId": 14,
   "starters": [
-   "7523",
-   "8151",
-   "9997",
-   "7547",
-   "12506",
+   "9229",
    "11584",
+   "9997",
    "12519",
+   "12506",
+   "7547",
+   "8151",
    "11539",
    "CAR"
   ],
   "teamName": "50 Shades of Zay",
   "ties": 0,
   "userId": "759861676316143616",
-  "wins": 7
+  "wins": 8
  }
 ]

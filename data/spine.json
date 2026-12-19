@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "throughWeek": 14,
- "builtAt": "2026-12-18T14:39:35.800Z",
+ "builtAt": "2026-12-19T13:49:41.198Z",
  "shrinkGames": 4,
  "positionMean": {
   "QB": 16.46,
@@ -12299,40 +12299,6 @@
   }
  },
  "schedule": {
-  "LAC": [
-   {
-    "week": 15,
-    "opponent": "SF",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "MIA",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "KC",
-    "home": true
-   }
-  ],
-  "SF": [
-   {
-    "week": 15,
-    "opponent": "LAC",
-    "home": false
-   },
-   {
-    "week": 16,
-    "opponent": "KC",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "PHI",
-    "home": true
-   }
-  ],
   "PHI": [
    {
     "week": 15,
@@ -12398,6 +12364,40 @@
    {
     "week": 17,
     "opponent": "DET",
+    "home": true
+   }
+  ],
+  "LAC": [
+   {
+    "week": 15,
+    "opponent": "SF",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "MIA",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "KC",
+    "home": true
+   }
+  ],
+  "SF": [
+   {
+    "week": 15,
+    "opponent": "LAC",
+    "home": false
+   },
+   {
+    "week": 16,
+    "opponent": "KC",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "PHI",
     "home": true
    }
   ],

@@ -2161,74 +2161,168 @@
   ],
   "15": [
     {
-      "url": "https://a.espncdn.com/photo/2026/1216/r1760766_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "DJ Moore reacts after scoring the game-winning touchdown in the Bears' wild-card playoff win against the Packers.",
-      "gameId": "401873124",
-      "week": 15,
-      "playerIds": [
-        "4983"
-      ],
-      "score": 8
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1218/r1761766_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1208/r1757119_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
-      "caption": "Zach Charbonnet of the Seattle Seahawks recorded 65 rushing yards on 18 carries in Week 14.",
+      "caption": "Christian McCaffrey #23 of the San Francisco 49ers runs with the football during the first half of the NFL game against the New York Giants at MetLife Stadium on December 6, 2026 in East Rutherford, New Jersey.",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [
-        "9753"
+        "4034"
+      ],
+      "score": 10.53
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1214/r1759739_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jaxon Smith-Njigba, WR, Seattle Seahawks",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "9488"
+      ],
+      "score": 9.19
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1215/r1760350_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "KC Concepcion, Cleveland Browns wide receiver",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "13298"
       ],
       "score": 7
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1218/r1761764_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/0903/r1711051_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
-      "caption": "James Cook III of the Buffalo Bills had 96 rushing yards on 14 carries in Week 14.",
+      "caption": "Justin Jefferson, Minnesota Vikings wide receiver",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [
-        "8138"
+        "6794"
       ],
       "score": 7
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1217/r1761244_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Matthew Golden",
+      "url": "https://a.espncdn.com/photo/2026/0914/r1716699_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jonathan Taylor, Indianapolis Colts running back",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [
-        "12501"
+        "6813"
       ],
-      "score": 5
+      "score": 7
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_085311077_3792975543/ss_20261216_085311077_3792975543.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1213/r1759592_2_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Chuba Hubbard, RB, Carolina Panthers",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "7594"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1215/r1760191_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Trey McBride, TE, Arizona Cardinals",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "8130"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_monangai/dm_261213_monangai.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Should the Browns look to build around Shedeur Sanders?",
+      "caption": "Why Kyle Monangai is set up for a strong finish to the season",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [
-        "12524"
+        "12534"
+      ],
+      "score": 5.61
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_fantasy_concepcion/dm_261213_fantasy_concepcion.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "KC Concepcion continues to be a plug-and-play WR in fantasy",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "13298"
       ],
       "score": 4
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1217/r1761140_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "In six games played this season, Saints rookie wide receiver Jordyn Tyson has 24 catches for 218 yards and one touchdown.",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_113844022_3790634/ss_20261214_113844022_3790634.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Is Chuba Hubbard fantasy football's MVP?",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "7594"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Anthony_Richardson/dm_261213_Anthony_Richardson.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Anthony Richardson is QB1 material for his Week 15 matchup",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "9229"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_travis_kelce/dm_261213_travis_kelce.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Travis Kelce still has weekly upside in fantasy",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [
+        "1466"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1006/r1727003_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Chiefs player in white jersey with red helmet and #9 pumping his arms while running with the ball",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [],
-      "score": 4
+      "score": 3
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1215/r1760161_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Justin Herbert, QB, Los Angeles Chargers",
+      "gameId": "401873124",
+      "week": 15,
+      "playerIds": [],
+      "score": 3
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1218/0e0f55e4-75b4-4650-bdda-deeef2f38c54/0e0f55e4-75b4-4650-bdda-deeef2f38c54.jpg",
@@ -2241,7 +2335,7 @@
       "score": 3
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1216/r1760707_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1004/r1725951_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
       "caption": "",
@@ -2251,16 +2345,28 @@
       "score": 2
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1216/r1760705_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Derrick Henry and the Ravens travel to Pittsburgh to face off against their AFC North rival Steelers Sunday (1 p.m. ET, CBS).",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_113039953_3790628/ss_20261214_113039953_3790628.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Should fantasy managers have buyer's remorse with Ja'Marr Chase?",
       "gameId": "401873124",
       "week": 15,
       "playerIds": [
-        "3198"
+        "7564"
       ],
       "score": 1
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/009faf1a-0d3b-45a1-89c5-c1d4bb646a6c/009faf1a-0d3b-45a1-89c5-c1d4bb646a6c.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Joe Milton carted off the field after a leg injury ",
+      "gameId": "401873125",
+      "week": 15,
+      "playerIds": [
+        "11557"
+      ],
+      "score": 0.85
     }
   ]
 }

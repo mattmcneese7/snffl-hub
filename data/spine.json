@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "throughWeek": 14,
- "builtAt": "2026-12-19T13:49:41.198Z",
+ "builtAt": "2026-12-20T14:03:00.197Z",
  "shrinkGames": 4,
  "positionMean": {
   "QB": 16.46,
@@ -12299,108 +12299,6 @@
   }
  },
  "schedule": {
-  "PHI": [
-   {
-    "week": 15,
-    "opponent": "SEA",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "HOU",
-    "home": true
-   },
-   {
-    "week": 17,
-    "opponent": "SF",
-    "home": false
-   }
-  ],
-  "SEA": [
-   {
-    "week": 15,
-    "opponent": "PHI",
-    "home": false
-   },
-   {
-    "week": 16,
-    "opponent": "LAR",
-    "home": true
-   },
-   {
-    "week": 17,
-    "opponent": "CAR",
-    "home": false
-   }
-  ],
-  "BUF": [
-   {
-    "week": 15,
-    "opponent": "CHI",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "DEN",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "MIA",
-    "home": false
-   }
-  ],
-  "CHI": [
-   {
-    "week": 15,
-    "opponent": "BUF",
-    "home": false
-   },
-   {
-    "week": 16,
-    "opponent": "GB",
-    "home": true
-   },
-   {
-    "week": 17,
-    "opponent": "DET",
-    "home": true
-   }
-  ],
-  "LAC": [
-   {
-    "week": 15,
-    "opponent": "SF",
-    "home": true
-   },
-   {
-    "week": 16,
-    "opponent": "MIA",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "KC",
-    "home": true
-   }
-  ],
-  "SF": [
-   {
-    "week": 15,
-    "opponent": "LAC",
-    "home": false
-   },
-   {
-    "week": 16,
-    "opponent": "KC",
-    "home": false
-   },
-   {
-    "week": 17,
-    "opponent": "PHI",
-    "home": true
-   }
-  ],
   "GB": [
    {
     "week": 15,
@@ -12807,6 +12705,108 @@
     "week": 17,
     "opponent": "CHI",
     "home": false
+   }
+  ],
+  "LAC": [
+   {
+    "week": 15,
+    "opponent": "SF",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "MIA",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "KC",
+    "home": true
+   }
+  ],
+  "SF": [
+   {
+    "week": 15,
+    "opponent": "LAC",
+    "home": false
+   },
+   {
+    "week": 16,
+    "opponent": "KC",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "PHI",
+    "home": true
+   }
+  ],
+  "PHI": [
+   {
+    "week": 15,
+    "opponent": "SEA",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "HOU",
+    "home": true
+   },
+   {
+    "week": 17,
+    "opponent": "SF",
+    "home": false
+   }
+  ],
+  "SEA": [
+   {
+    "week": 15,
+    "opponent": "PHI",
+    "home": false
+   },
+   {
+    "week": 16,
+    "opponent": "LAR",
+    "home": true
+   },
+   {
+    "week": 17,
+    "opponent": "CAR",
+    "home": false
+   }
+  ],
+  "BUF": [
+   {
+    "week": 15,
+    "opponent": "CHI",
+    "home": true
+   },
+   {
+    "week": 16,
+    "opponent": "DEN",
+    "home": false
+   },
+   {
+    "week": 17,
+    "opponent": "MIA",
+    "home": false
+   }
+  ],
+  "CHI": [
+   {
+    "week": 15,
+    "opponent": "BUF",
+    "home": false
+   },
+   {
+    "week": 16,
+    "opponent": "GB",
+    "home": true
+   },
+   {
+    "week": 17,
+    "opponent": "DET",
+    "home": true
    }
   ],
   "KC": [

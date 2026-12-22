@@ -2161,18 +2161,6 @@
   ],
   "15": [
     {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762845_2_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Bills quarterback Josh Allen has returned to his MVP form over the past two weeks.",
-      "gameId": "401873135",
-      "week": 15,
-      "playerIds": [
-        "4984"
-      ],
-      "score": 12
-    },
-    {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/d9274b86556d497388808afbf63fef2d1228/d9274b86556d497388808afbf63fef2d1228.jpg",
       "width": 576,
       "height": 324,
@@ -2185,17 +2173,28 @@
       "score": 9.28
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762715_2_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Brock Purdy and the 49ers head to Kansas City as slight favorites against Patrick Mahomes and the Chiefs.",
-      "gameId": "401873135",
+      "url": "https://a.espncdn.com/photo/2026/0910/r1714178_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jaxon Smith-Njigba, Seattle Seahawks wide receiver",
+      "gameId": "401873125",
       "week": 15,
       "playerIds": [
-        "4046",
-        "8183"
+        "9488"
       ],
-      "score": 7.82
+      "score": 9.19
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/0914/r1716699_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jonathan Taylor, Indianapolis Colts running back",
+      "gameId": "401873125",
+      "week": 15,
+      "playerIds": [
+        "6813"
+      ],
+      "score": 8.2
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/26b20e186c2942239433892f83b983421083/26b20e186c2942239433892f83b983421083.jpg",
@@ -2210,26 +2209,14 @@
       "score": 7.81
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_113626855_3801715/ss_20261221_113626855_3801715.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Dopp: Malik Nabers still has not hit his fantasy ceiling",
-      "gameId": "401873135",
-      "week": 15,
-      "playerIds": [
-        "11632"
-      ],
-      "score": 6.68
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762830_608x342_16-9.jpg",
-      "width": 608,
-      "height": 342,
-      "caption": "Fernando Mendoza finished with 224 passing yards and two touchdowns. But why couldn't the Raiders stick it out and win?",
-      "gameId": "401873135",
+      "url": "https://a.espncdn.com/photo/2026/1222/r1763229_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Chris Jones",
+      "gameId": "401873125",
       "week": 15,
       "playerIds": [],
-      "score": 4
+      "score": 3
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_Cardinals_lose_to_Jets_IA/dm_261221_Cardinals_lose_to_Jets_IA.jpg",
@@ -2252,26 +2239,14 @@
       "score": 3
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_120525328_3801731/ss_20261221_120525328_3801731.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Should fantasy managers officially be out on Jayden Daniels?",
-      "gameId": "401873135",
-      "week": 15,
-      "playerIds": [
-        "11566"
-      ],
-      "score": 2.72
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762860_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "",
-      "gameId": "401873135",
+      "url": "https://a.espncdn.com/photo/2026/1027/r1736798_600x400_3-2.jpg",
+      "width": 600,
+      "height": 400,
+      "caption": "Tanner McKee warms up before the game vs. Dallas Cowboys at Lincoln Financial Field in Philadelphia, Pennsylvania, on Oct. 26, 2026.",
+      "gameId": "401873125",
       "week": 15,
       "playerIds": [],
-      "score": 2
+      "score": 1
     },
     {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/009faf1a-0d3b-45a1-89c5-c1d4bb646a6c/009faf1a-0d3b-45a1-89c5-c1d4bb646a6c.jpg",
@@ -2279,6 +2254,18 @@
       "height": 324,
       "caption": "Joe Milton carted off the field after a leg injury ",
       "gameId": "401873125",
+      "week": 15,
+      "playerIds": [
+        "11557"
+      ],
+      "score": 0.85
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Could_this_be_the_last_time_we_see_Joe_Milton_III_this_season/dm_261220_Could_this_be_the_last_time_we_see_Joe_Milton_III_this_season.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Tim McManus reacts to Joe Milton III's strong performance before exiting the game against the Seahawks with an ankle injury.",
+      "gameId": "401873127",
       "week": 15,
       "playerIds": [
         "11557"

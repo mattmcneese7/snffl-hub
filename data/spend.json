@@ -467,8 +467,50 @@
    "job": "rag retry shart",
    "model": "claude-sonnet-5",
    "usd": 0.0741
+  },
+  {
+   "at": "2026-12-22T22:36:25.528Z",
+   "job": "rag week 15",
+   "model": "claude-sonnet-5",
+   "usd": 0.2463
+  },
+  {
+   "at": "2026-12-22T22:37:37.449Z",
+   "job": "rag retry shart",
+   "model": "claude-sonnet-5",
+   "usd": 0.1608
+  },
+  {
+   "at": "2026-12-22T22:37:47.140Z",
+   "job": "rag retry manager",
+   "model": "claude-sonnet-5",
+   "usd": 0.0219
+  },
+  {
+   "at": "2026-12-22T22:37:56.702Z",
+   "job": "rag retry game",
+   "model": "claude-sonnet-5",
+   "usd": 0.0224
+  },
+  {
+   "at": "2026-12-22T22:38:46.463Z",
+   "job": "rag retry around",
+   "model": "claude-sonnet-5",
+   "usd": 0.052
+  },
+  {
+   "at": "2026-12-22T22:39:29.937Z",
+   "job": "rag retry around",
+   "model": "claude-sonnet-5",
+   "usd": 0.0584
+  },
+  {
+   "at": "2026-12-22T22:40:37.872Z",
+   "job": "rag retry power",
+   "model": "claude-sonnet-5",
+   "usd": 0.0747
   }
  ],
  "limitUsd": 15,
- "spent": 4.355
+ "spent": 4.9915
 }

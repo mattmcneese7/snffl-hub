@@ -2275,30 +2275,6 @@
   ],
   "16": [
     {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762939_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "DJ Moore has found the end zone in four of his last six games.",
-      "gameId": "401873143",
-      "week": 16,
-      "playerIds": [
-        "4983"
-      ],
-      "score": 11.75
-    },
-    {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762929_2_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Chuba Hubbard enters Week 16 with a whopping 19 touchdowns on the season.",
-      "gameId": "401873143",
-      "week": 16,
-      "playerIds": [
-        "7594"
-      ],
-      "score": 10
-    },
-    {
       "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/c89b41c56ac342769c906dea8b26811042/c89b41c56ac342769c906dea8b26811042.jpg",
       "width": 576,
       "height": 324,
@@ -2323,14 +2299,38 @@
       "score": 7.4
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1221/r1762922_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "Brock Purdy has a tougher matchup this week, as the 49ers play the Chiefs on the road.",
-      "gameId": "401873143",
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/e8e329fa22d146ec96ccb08d11d243391206/e8e329fa22d146ec96ccb08d11d243391206.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Drue Tranquill picks off Brock Purdy",
+      "gameId": "401873153",
       "week": 16,
       "playerIds": [
         "8183"
+      ],
+      "score": 7.33
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/e8dd157a7ca0493897fad1ab6ffbd011159/e8dd157a7ca0493897fad1ab6ffbd011159.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Aaron Glenn has a blast throwing challenge flag on Garrett Wilson's grab",
+      "gameId": "401873151",
+      "week": 16,
+      "playerIds": [
+        "8146"
+      ],
+      "score": 7.2
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1116/r1746641_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "With a Week 11 bye, you already knew you needed a Drake Maye replacement this Sunday -- and then, this happened.",
+      "gameId": "401873143",
+      "week": 16,
+      "playerIds": [
+        "11564"
       ],
       "score": 7
     },
@@ -2347,31 +2347,39 @@
       "score": 6.75
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_113626855_3801715/ss_20261221_113626855_3801715.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1227/r1764716_2_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "The Jets' Cade Klubnik on Sunday became the third rookie quarterback in NFL history with at least 250 passing yards, two touchdown passes and no interceptions in a game he did not start.",
+      "gameId": "401873143",
+      "week": 16,
+      "playerIds": [],
+      "score": 6
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_114332570_3808329/ss_20261228_114332570_3808329.jpg",
       "width": 576,
       "height": 324,
-      "caption": "Dopp: Malik Nabers still has not hit his fantasy ceiling ",
+      "caption": "Parker Washington's Week 16 fantasy recap",
       "gameId": "401873143",
       "week": 16,
       "playerIds": [
-        "11632"
+        "9487"
       ],
-      "score": 4
+      "score": 4.18
     },
     {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Why Sean Tucker is a fantasy must-have",
+      "url": "https://a.espncdn.com/photo/2026/1228/r1764980_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jeremiah Trotter Jr.",
       "gameId": "401873143",
       "week": 16,
-      "playerIds": [
-        "9506"
-      ],
-      "score": 4
+      "playerIds": [],
+      "score": 3
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/1227/r1764570_1296x729_16-9.jpg",
+      "url": "https://a.espncdn.com/photo/2026/1228/r1765002_1296x729_16-9.jpg",
       "width": 1296,
       "height": 729,
       "caption": "",
@@ -2381,25 +2389,13 @@
       "score": 2
     },
     {
-      "url": "https://a.espncdn.com/photo/2026/0330/r1636093_1296x729_16-9.jpg",
-      "width": 1296,
-      "height": 729,
-      "caption": "",
+      "url": "https://a.espncdn.com/photo/2026/1228/r1764976_608x342_16-9.jpg",
+      "width": 608,
+      "height": 342,
+      "caption": "The Seahawks' defense has held opponents under 20 points in six of its past seven games.",
       "gameId": "401873143",
       "week": 16,
       "playerIds": [],
-      "score": 2
-    },
-    {
-      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104713639_3804533/ss_20261223_104713639_3804533.jpg",
-      "width": 576,
-      "height": 324,
-      "caption": "Should fantasy managers bench Bryce Young despite hot stretch?",
-      "gameId": "401873143",
-      "week": 16,
-      "playerIds": [
-        "9228"
-      ],
       "score": 1
     }
   ]

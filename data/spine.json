@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "throughWeek": 16,
- "builtAt": "2026-12-30T15:45:32.971Z",
+ "builtAt": "2026-12-31T15:57:48.428Z",
  "shrinkGames": 4,
  "positionMean": {
   "QB": 16.25,
@@ -7151,14 +7151,14 @@
   },
   "11068": {
    "weeks": 12,
-   "snapShare": 0.23,
+   "snapShare": 0.226,
    "targetShare": 0.029,
    "carryShare": 0,
    "redZone": 0.25,
    "pointsPerGame": 1.03,
    "recent": {
     "weeks": 1,
-    "snapShare": 0.262,
+    "snapShare": 0,
     "targetShare": 0.045,
     "carryShare": 0,
     "redZone": 0,

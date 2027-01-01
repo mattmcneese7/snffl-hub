@@ -2474,5 +2474,97 @@
       ],
       "score": 1.93
     }
+  ],
+  "17": [
+    {
+      "url": "https://a.espncdn.com/photo/2026/1228/r1765033_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Brock Bowers is coming off a nine-catch game on Sunday.",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [
+        "11604"
+      ],
+      "score": 10
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1228/r1765026_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Ashton Jeanty combined for 157 yards and a touchdown against Tennessee on Sunday.",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [
+        "12527"
+      ],
+      "score": 10
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1228/r1765031_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Pat Bryant has trended up more than just about any other player in fantasy during the second half of the season.",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [
+        "12492"
+      ],
+      "score": 7
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_105718251_3808293/ss_20261228_105718251_3808293.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Mike Clay: Pat Bryant is a superstar in fantasy",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [
+        "12492"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/ss_20261227_205409523_3807867/ss_20261227_205409523_3807867.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [
+        "12527"
+      ],
+      "score": 4
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1231/r1766054_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Jameis Winston will start for the Giants in Week 17 against the Dallas Cowboys.",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [],
+      "score": 3
+    },
+    {
+      "url": "https://a.espncdn.com/photo/2026/1222/r1763126_1296x729_16-9.jpg",
+      "width": 1296,
+      "height": 729,
+      "caption": "Byron Murphy II and the Seahawks defense have helped Seattle rattle off four wins in 19 days.",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [],
+      "score": 3
+    },
+    {
+      "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/09e3f2b17c724715855367381097583013/09e3f2b17c724715855367381097583013.jpg",
+      "width": 576,
+      "height": 324,
+      "caption": "Dexter Lawrence seals the Bengals victory with a game winning sack",
+      "gameId": "401873156",
+      "week": 17,
+      "playerIds": [],
+      "score": 3
+    }
   ]
 }

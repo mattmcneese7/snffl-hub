@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "throughWeek": 16,
- "builtAt": "2027-01-01T16:20:42.718Z",
+ "builtAt": "2027-01-02T15:03:04.698Z",
  "shrinkGames": 4,
  "positionMean": {
   "QB": 16.25,
@@ -12478,20 +12478,6 @@
   }
  },
  "schedule": {
-  "CIN": [
-   {
-    "week": 17,
-    "opponent": "BAL",
-    "home": true
-   }
-  ],
-  "BAL": [
-   {
-    "week": 17,
-    "opponent": "CIN",
-    "home": false
-   }
-  ],
   "JAX": [
    {
     "week": 17,
@@ -12517,6 +12503,20 @@
    {
     "week": 17,
     "opponent": "LAC",
+    "home": false
+   }
+  ],
+  "CIN": [
+   {
+    "week": 17,
+    "opponent": "BAL",
+    "home": true
+   }
+  ],
+  "BAL": [
+   {
+    "week": 17,
+    "opponent": "CIN",
     "home": false
    }
   ],
